@@ -11,5 +11,5 @@ export type ProjectType = {
   title: string;
   description: string;
   date: string;
-  propertyName: string;
+  images: string[];
 };
