@@ -1,14 +1,12 @@
+import { titleBG, titleStyle } from "@/constants/styles";
 import { Dot } from "lucide-react";
 
 export default function ProfileDetails() {
   return (
     <div className="flex flex-col items-center justify-center h-full ">
       <header>
-        <h1 className="text-4xl md:text-7xl font-bold text-center w-fit">
-          Crafting{" "}
-          <span className="bg-gradient-to-r from-blue-500  to-purple-500 bg-clip-text text-transparent">
-            Quality Software Solutions
-          </span>
+        <h1 className={titleStyle}>
+          Crafting <span className={titleBG}>Quality Software Solutions</span>
         </h1>
       </header>
       <p className="text-neutral-700 mt-5 text-center">

@@ -1,3 +1,4 @@
+import { titleBG, titleStyle } from "@/constants/styles";
 import { techStackList } from "@/constants/tech-stacks";
 import { TechStackType } from "@/types/commonTypes";
 
@@ -35,9 +36,7 @@ export default function TechStackSection() {
   return (
     <div className="flex flex-col gap-10">
       <header className="flex flex-col items-center justify-center">
-        <h3 className="text-6xl font-bold text-center bg-gradient-to-r from-purple-500  to-purple-800 w-fit bg-clip-text text-transparent">
-          Tech Box
-        </h3>
+        <h3 className={`${titleStyle} ${titleBG}`}>Tech Box</h3>
         <p className="text-neutral-700 mt-5 text-center">
           I'm proficient in a range of modern technologies that i use to build
           highly functional solutions. These are some of my main technologies.

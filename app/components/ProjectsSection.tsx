@@ -8,6 +8,7 @@ import {
   CarouselItem,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
+import { titleBG, titleStyle } from "@/constants/styles";
 
 const ProejctCard = ({
   project,
@@ -58,15 +59,13 @@ export default function ProjectsSection() {
   return (
     <div className="flex flex-col gap-10">
       <header className="flex flex-col items-center justify-center w-full">
-        <h3 className="text-6xl font-bold text-center bg-gradient-to-r from-blue-500  to-blue-800 w-fit bg-clip-text text-transparent">
-          Recent Projects
-        </h3>
+        <h3 className={`${titleStyle} ${titleBG}`}>Recent Projects</h3>
         <p className="text-neutral-700 text-center mt-5">
           Check out some of my projects, created with love and dedication, each
           one reflecting the passion and soul I poured into every detail.
         </p>
       </header>
-      <ul className="grid grid-cols-2 gap-4">
+      <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {projects.map((project, index) => (
           <ProejctCard key={project.title} project={project} index={index} />
         ))}
