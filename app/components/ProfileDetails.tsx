@@ -10,9 +10,9 @@ export default function ProfileDetails() {
         </h1>
       </header>
       <p className="text-neutral-700 mt-5 text-center">
-        Hi, 👋 I'm Alexis Ortega. A passionate Software Developer turning ideas
-        into reality through code. I create functional, impactful, and
-        user-friendly applications that inspire and innovate.
+        {
+          "Hi, 👋 I'm Alexis Ortega. A passionate Software Developer turning ideas into reality through code. I create functional, impactful, and user-friendly applications that inspire and innovate."
+        }
       </p>
       <p className="mt-5 flex items-center gap-2">
         <span className="font-semibold flex items-center relative">

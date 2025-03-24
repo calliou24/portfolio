@@ -38,8 +38,9 @@ export default function TechStackSection() {
       <header className="flex flex-col items-center justify-center">
         <h3 className={`${titleStyle} ${titleBG}`}>Tech Box</h3>
         <p className="text-neutral-700 mt-5 text-center">
-          I'm proficient in a range of modern technologies that i use to build
-          highly functional solutions. These are some of my main technologies.
+          {
+            "I'm proficient in a range of modern technologies that i use to build highly functional solutions. These are some of my main technologies."
+          }
         </p>
       </header>
       <div className="flex flex-col gap-4">
