@@ -33,12 +33,12 @@ const ProejctCard = ({
           ]}
         >
           <CarouselContent>
-            {project.images.map((image) => (
-              <CarouselItem key={image.src}>
+            {Array.from({ length: 3 }).map((_, index) => (
+              <CarouselItem key={index}>
                 <Image
-                  src={image}
-                  width={image.width}
-                  height={image.height}
+                  src={"/projects-screenshots/craftify/1.png"}
+                  width={1917}
+                  height={991}
                   className="border-0 aspect-6/3 object-cover rounded-tr-xl rounded-tl-xl"
                   alt={project.title}
                 />
