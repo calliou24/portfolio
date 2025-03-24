@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { titleBG, titleStyle } from "@/constants/styles";
+import Image from "next/image";
 
 const ProejctCard = ({
   project,
@@ -34,8 +35,10 @@ const ProejctCard = ({
           <CarouselContent>
             {project.images.map((image) => (
               <CarouselItem key={image}>
-                <img
+                <Image
                   src={image}
+                  width={1917}
+                  height={991}
                   className="border-0 aspect-6/3 object-cover rounded-tr-xl rounded-tl-xl"
                   alt={project.title}
                 />
