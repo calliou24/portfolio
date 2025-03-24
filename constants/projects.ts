@@ -16,9 +16,9 @@ export const projects: ProjectType[] = [
     description: "A link sharing profile app.",
     date: "Apr 3, 2025",
     images: [
-      "/projects-screenshots/linkshare/1.png",
-      "/projects-screenshots/linkshare/2.png",
-      "/projects-screenshots/linkshare/3.png",
+      "/projects-screenshots/links/1.png",
+      "/projects-screenshots/links/2.png",
+      "/projects-screenshots/links/3.png",
     ],
   },
   {
