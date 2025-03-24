@@ -36,7 +36,7 @@ const ProejctCard = ({
             {project.images.map((image) => (
               <CarouselItem key={image.src}>
                 <Image
-                  src={image.src}
+                  src={image}
                   width={image.width}
                   height={image.height}
                   className="border-0 aspect-6/3 object-cover rounded-tr-xl rounded-tl-xl"
