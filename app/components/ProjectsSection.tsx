@@ -18,7 +18,7 @@ import { ProjectType } from "@/types/commonTypes";
 
 // styles
 import { titleBG, titleStyle } from "@/constants/styles";
-import { ArrowUpRight, Code } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 // motion
 
