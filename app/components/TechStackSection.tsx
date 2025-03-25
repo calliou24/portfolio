@@ -1,6 +1,7 @@
 import { titleBG, titleStyle } from "@/constants/styles";
 import { techStackList } from "@/constants/tech-stacks";
 import { TechStackType } from "@/types/commonTypes";
+import Image from "next/image";
 
 function TechStackList({ techStack }: { techStack: TechStackType[] }) {
   return (
@@ -13,11 +14,12 @@ function TechStackList({ techStack }: { techStack: TechStackType[] }) {
           <div
             className={`aspect-square rounded ${tech.bgColor} w-10 h-10 grid place-items-center rounded-lg`}
           >
-            <img
-              width={"70%"}
-              height={"70%"}
+            <Image
+              className="rounded"
+              width={30}
+              height={30}
               alt={tech.name}
-              src={"/app-icons/" + tech.propertyName + ".png"}
+              src={tech.image}
             />
           </div>
           <p className="flex flex-col gap-1 text-center">
@@ -38,19 +40,33 @@ export default function TechStackSection() {
       <header className="flex flex-col items-center justify-center">
         <h3 className={`${titleStyle} ${titleBG}`}>Tech Box</h3>
         <p className="text-neutral-700 mt-5 text-center">
-          {
-            "I'm proficient in a range of modern technologies that i use to build highly functional solutions. These are some of my main technologies."
-          }
+          I'm proficient in a range of modern technologies that i use to build
+          highly functional solutions. These are some of my main technologies.
         </p>
       </header>
-      <div className="flex flex-col gap-4">
-        <p className="font-semibold">Frontend</p>
+      <div className="flex flex-col gap-10">
+        <div className="relative grid place-items-center">
+          <div className="bg-neutral-300 w-full h-px absolute" />
+          <p className="bg-white relative p-0.5 px-2 text-neutral-700">
+            Frontend
+          </p>
+        </div>
         <TechStackList techStack={techStackList.frontend} />
 
-        <p className="font-semibold mt-2">Backend</p>
+        <div className="relative grid place-items-center">
+          <div className="bg-neutral-300 w-full h-px absolute" />
+          <p className="bg-white relative p-0.5 px-2 text-neutral-700">
+            Backend
+          </p>
+        </div>
         <TechStackList techStack={techStackList.backend} />
 
-        <p className="font-semibold mt-2">DevOps</p>
+        <div className="relative grid place-items-center">
+          <div className="bg-neutral-300 w-full h-px absolute" />
+          <p className="bg-white relative p-0.5 px-2 text-neutral-700">
+            DevOps
+          </p>
+        </div>
         <TechStackList techStack={techStackList.devops} />
       </div>
     </div>

@@ -3,6 +3,7 @@ export type TechStackType = {
   propertyName: string;
   description: string;
   bgColor?: string;
+  image: string;
 };
 
 export type ProjectType = {
