@@ -12,7 +12,7 @@ export default function Home() {
         <article className="h-screen">
           <ProfileDetails />
         </article>
-        <article className="flex flex-col gap-30 ">
+        <article className="flex flex-col gap-30 pb-10">
           <ExperienceSection />
           <ProjectsSection />
           <TechStackSection />
