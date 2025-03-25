@@ -2,9 +2,10 @@ import { ProjectType } from "@/types/commonTypes";
 
 export const projects: ProjectType[] = [
   {
-    title: "Craftify 🔨",
+    title: "Craftify",
+    propertyName: "craftify",
     description:
-      "Create stunning user interfaces with ease and intuitive drag-and-drop platform empowers anyone to build custom designs in minutes — no coding required.",
+      "Create stunning user interfaces with ease and intuitive platform empowers to build beautiful designs in minutes.",
     date: "Apr 3, 2025",
     images: [
       "/projects-screenshots/craftify/1.png",
@@ -14,7 +15,8 @@ export const projects: ProjectType[] = [
     link: "https://landing-page-builder-woad.vercel.app",
   },
   {
-    title: "LinkShare 🔗",
+    title: "LinkShare",
+    propertyName: "linkshare",
     description:
       "Share and organize your favorite links effortlessly with a streamlined platform that makes it easy to save, manage, and share links in one place.",
     date: "Apr 3, 2025",
@@ -26,9 +28,10 @@ export const projects: ProjectType[] = [
     link: "https://link-sharing-app-inky.vercel.app",
   },
   {
-    title: "Dictionary 📕",
+    title: "Dictionary",
+    propertyName: "dictionary",
     description:
-      "Explore meanings and break language barriers with an all-in-one dictionary and translator app that helps you quickly look up definitions, synonyms, and translations in real time.",
+      "Break language barriers with an all-in-one dictionary and translator app that helps you quickly look up every word in real time.",
     date: "Apr 3, 2025",
     images: [
       "/projects-screenshots/dictionary/1.png",

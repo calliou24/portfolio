@@ -18,6 +18,9 @@ import { ProjectType } from "@/types/commonTypes";
 
 // styles
 import { titleBG, titleStyle } from "@/constants/styles";
+import { ArrowUpRight, Code } from "lucide-react";
+
+// motion
 
 const ProejctCard = ({
   project,
@@ -27,8 +30,37 @@ const ProejctCard = ({
   index: number;
 }) => {
   return (
-    <li onClick={() => window.open(project.link, "_blank")}>
-      <SpotlightCard className="w-full rounded-xl overflow-hidden border border-neutral-100 shadow">
+    <li
+      id={"project-card-" + project.propertyName}
+      // onClick={() => window.open(project.link, "_blank")}
+      className="relative"
+    >
+      <SpotlightCard className="w-full rounded-xl overflow-hidden border border-neutral-100 shadow bg-stone-50">
+        <header className="p-5 flex flex-col gap-5 bg-transparent mt-5">
+          <h4 className="text-4xl font-bold w-fit">{project.title}</h4>
+          <div className="text-md flex flex-col gap-5">
+            <p>{project.description} </p>
+            <div className="flex gap-5">
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-500 flex items-center gap-1 font-semibold"
+              >
+                Visit {project.title} <ArrowUpRight />
+              </a>
+              {/* <a
+                // href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-500 flex items-center gap-1 font-semibold"
+              >
+                View Source Code
+                <ArrowUpRight />
+              </a> */}
+            </div>
+          </div>
+        </header>
         <Carousel
           opts={{
             align: "start",
@@ -54,13 +86,6 @@ const ProejctCard = ({
             ))}
           </CarouselContent>
         </Carousel>
-        <footer className="p-5 flex flex-col gap-5 relative">
-          <h4 className="text-4xl font-bold">{project.title}</h4>
-          <div className="text-md flex justify-between gap-5">
-            <p className="">{project.description}</p>
-            <span className="whitespace-nowrap ">{project.date}</span>
-          </div>
-        </footer>
       </SpotlightCard>
     </li>
   );
@@ -76,7 +101,7 @@ export default function ProjectsSection() {
           one reflecting the passion and soul I poured into every detail.
         </p>
       </header>
-      <ul className="grid grid-cols-1 gap-4">
+      <ul className="grid grid-cols-1 gap-10">
         {projects.map((project, index) => (
           <ProejctCard key={project.title} project={project} index={index} />
         ))}

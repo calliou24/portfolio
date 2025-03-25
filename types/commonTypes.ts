@@ -8,6 +8,7 @@ export type TechStackType = {
 
 export type ProjectType = {
   title: string;
+  propertyName: string;
   description: string;
   date: string;
   images: string[];
