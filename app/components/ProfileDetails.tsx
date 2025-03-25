@@ -23,23 +23,25 @@ export default function ProfileDetails() {
           </motion.div>
         </h1>
       </header>
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: [0, 1] }}
-        className="text-lg mt-5 text-center"
-      >
-        Hi
+      <div className="flex items-center justify-center gap-2">
         <motion.div
-          className="inline-block cursor-default"
-          whileHover={{ rotate: 30, scale: 2 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: [0, 1] }}
+          className="text-lg mt-5 text-center"
         >
-          👋
+          Hi
+          <motion.div
+            className="inline-block cursor-default"
+            whileHover={{ rotate: 30, scale: 2 }}
+          >
+            👋
+          </motion.div>
+          , I'm <b className="underline">Alexis Ortega</b>. A passionate
+          Software Developer that turn ideas into reality through code. I create
+          functional, impactful, and user-friendly applications that inspire and
+          innovate.
         </motion.div>
-        , I'm <b className="underline">Alexis Ortega</b>. A passionate Software
-        Developer that turn ideas into reality through code. I create
-        functional, impactful, and user-friendly applications that inspire and
-        innovate.
-      </motion.div>
+      </div>
       <p className="mt-5 flex items-center gap-2">
         <span className="font-semibold flex items-center relative">
           <Dot className="size-15 text-emerald-400 absolute left-[-40px]" />

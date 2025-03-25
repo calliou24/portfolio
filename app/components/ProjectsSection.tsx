@@ -30,11 +30,7 @@ const ProejctCard = ({
   index: number;
 }) => {
   return (
-    <li
-      id={"project-card-" + project.propertyName}
-      // onClick={() => window.open(project.link, "_blank")}
-      className="relative"
-    >
+    <li id={"project-card-" + project.propertyName} className="relative">
       <SpotlightCard className="w-full rounded-xl overflow-hidden border border-neutral-100 shadow bg-stone-50">
         <header className="p-5 flex flex-col gap-5 bg-transparent mt-5">
           <h4 className="text-4xl font-bold w-fit">{project.title}</h4>

@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${instrumentSans.className} antialiased flex flex-col items-center `}
+        className={`${instrumentSans.className} antialiased flex flex-col items-center`}
       >
         {children}
       </body>
