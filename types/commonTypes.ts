@@ -1,5 +1,3 @@
-import { StaticImageData } from "next/image";
-
 export type TechStackType = {
   name: string;
   propertyName: string;
@@ -12,4 +10,5 @@ export type ProjectType = {
   description: string;
   date: string;
   images: string[];
+  link: string;
 };
