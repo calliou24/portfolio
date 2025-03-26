@@ -40,7 +40,7 @@ export default function TechStackSection() {
         <div className="flex items-center justify-between gap-2">
           <SectionTitle
             title="Tech"
-            subtitle="Knowledge"
+            subtitle="Stack"
             Icon={<Code className="size-20 text-neutral-200" />}
           />
         </div>
