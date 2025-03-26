@@ -14,16 +14,18 @@ export default function ServicesSection() {
         Icon={<Handshake className="size-20 text-neutral-200" />}
       />
 
-      <ul className="mt-10 grid grid-cols-1 gap-10">
+      <ul className="mt-10 grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-9">
         {services.map((service, index) => (
           <li
             key={index}
-            className="flex flex-col gap-5 overflow-hidden border-0 border-b border-neutral-400 py-10"
+            className="grid overflow-hidden border p-10 rounded-xl"
           >
-            <h3 className="text-3xl md:text-5xl font-bold w-full">
+            <h3 className="text-3xl md:text-3xl font-bold w-full text-center min-h-30 flex items-center justify-center ">
               {service.title}
             </h3>
-            <p className="text-lg w-fit">{service.description}</p>
+            <p className="text-lg w-fit text-center self-end">
+              {service.description}
+            </p>
           </li>
         ))}
       </ul>

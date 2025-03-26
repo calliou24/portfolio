@@ -1,11 +1,11 @@
 export const services = [
   {
-    title: "Web App Development",
+    title: "Web Development",
     description:
       "I create full-stack web applications tailored to your needs, focusing on performance, scalability, and a seamless user experience.",
   },
   {
-    title: "API Development & Integration",
+    title: "Backend APIs",
     description:
       "I build and integrate reliable APIs to ensure smooth communication between systems, enhancing functionality and efficiency.",
   },
