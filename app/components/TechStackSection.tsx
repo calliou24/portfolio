@@ -1,7 +1,9 @@
 import { titleBG, titleStyle } from "@/constants/styles";
 import { techStackList } from "@/constants/tech-stacks";
 import { TechStackType } from "@/types/commonTypes";
+import { Code } from "lucide-react";
 import Image from "next/image";
+import SectionTitle from "../ui/SectionTitle";
 
 function TechStackList({ techStack }: { techStack: TechStackType[] }) {
   return (
@@ -37,15 +39,21 @@ function TechStackList({ techStack }: { techStack: TechStackType[] }) {
 export default function TechStackSection() {
   return (
     <div className="flex flex-col gap-10" id="tech-stack">
-      <header className="flex flex-col items-center justify-center">
-        <h3 className={`${titleStyle} ${titleBG}`}>Tech Box</h3>
-        <p className="text-neutral-700 mt-5 text-center">
+      <header className="flex flex-col w-full">
+        <div className="flex items-center justify-between gap-2">
+          <SectionTitle
+            title="Tech"
+            subtitle="Knowledge"
+            Icon={<Code className="size-20 text-neutral-200" />}
+          />
+        </div>
+        <p className="text-neutral-700 mt-5">
           I'm proficient in a range of modern technologies that i use to build
           highly functional solutions. These are some of my main technologies.
         </p>
       </header>
       <div className="flex flex-col gap-10">
-        <div className="relative grid place-items-center">
+        <div className="relative flex items-center">
           <div className="bg-neutral-300 w-full h-px absolute" />
           <p className="bg-white relative p-0.5 px-2 text-neutral-700">
             Frontend
@@ -53,7 +61,7 @@ export default function TechStackSection() {
         </div>
         <TechStackList techStack={techStackList.frontend} />
 
-        <div className="relative grid place-items-center">
+        <div className="relative flex items-center">
           <div className="bg-neutral-300 w-full h-px absolute" />
           <p className="bg-white relative p-0.5 px-2 text-neutral-700">
             Backend
@@ -61,7 +69,7 @@ export default function TechStackSection() {
         </div>
         <TechStackList techStack={techStackList.backend} />
 
-        <div className="relative grid place-items-center">
+        <div className="relative flex items-center">
           <div className="bg-neutral-300 w-full h-px absolute" />
           <p className="bg-white relative p-0.5 px-2 text-neutral-700">
             DevOps

@@ -1,5 +1,4 @@
-export const titleStyle =
-  "text-4xl md:text-7xl font-bold font-bold text-center ";
+export const titleStyle = "text-4xl md:text-7xl font-bold font-bold uppercase";
 
 export const titleBG =
-  "bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent";
+  "bg-gradient-to-r from-blue-500 to-violet-800 bg-clip-text text-transparent w-fit";

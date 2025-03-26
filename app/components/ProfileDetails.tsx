@@ -9,7 +9,7 @@ export default function ProfileDetails() {
       className="flex flex-col items-center justify-center h-full "
     >
       <header>
-        <h1 className={titleStyle}>
+        <h1 className={`${titleStyle} text-center`}>
           <motion.div
             initial={{ opacity: 0 }}
             animate={{
@@ -21,7 +21,7 @@ export default function ProfileDetails() {
             }}
             className={`${titleBG} inline-block`}
           >
-            <span className="text-black">Crafting</span> Quality Software
+            <span className="text-black">Building</span> Quality Software
             Solutions
           </motion.div>
         </h1>

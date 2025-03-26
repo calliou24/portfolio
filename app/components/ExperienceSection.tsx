@@ -1,13 +1,17 @@
 import { experience } from "@/constants/experience";
-import { titleBG, titleStyle } from "@/constants/styles";
-import { Dot } from "lucide-react";
+import { Briefcase, Dot } from "lucide-react";
+import SectionTitle from "../ui/SectionTitle";
 
 export default function ExperienceSection() {
   return (
     <div id="experience">
       <header>
-        <h3 className={`${titleStyle} ${titleBG}`}>Experience</h3>
-        <p className="text-neutral-700 text-center mt-5">
+        <SectionTitle
+          title="Explore"
+          subtitle="My Journey"
+          Icon={<Briefcase className="size-20 text-neutral-200" />}
+        />
+        <p className="text-neutral-700 mt-5">
           Explore my journey through different experiences that have shaped my
           skills, mindset, and passion for creating meaningful solutions.
         </p>

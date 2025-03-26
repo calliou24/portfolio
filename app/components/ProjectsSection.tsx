@@ -18,7 +18,8 @@ import { ProjectType } from "@/types/commonTypes";
 
 // styles
 import { titleBG, titleStyle } from "@/constants/styles";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Monitor } from "lucide-react";
+import SectionTitle from "../ui/SectionTitle";
 
 // motion
 
@@ -90,9 +91,13 @@ const ProejctCard = ({
 export default function ProjectsSection() {
   return (
     <div id="projects" className="flex flex-col gap-10">
-      <header className="flex flex-col items-center justify-center w-full">
-        <h3 className={`${titleStyle} ${titleBG}`}>Recent Projects</h3>
-        <p className="text-neutral-700 text-center mt-5">
+      <header className="flex flex-col w-full">
+        <SectionTitle
+          title="Recent"
+          subtitle="Projects"
+          Icon={<Monitor className="size-20 text-neutral-200" />}
+        />
+        <p className="text-neutral-700 mt-5">
           Check out some of my projects, created with love and dedication, each
           one reflecting the passion and soul I poured into every detail.
         </p>
