@@ -17,7 +17,6 @@ import Autoplay from "embla-carousel-autoplay";
 import { ProjectType } from "@/types/commonTypes";
 
 // styles
-import { titleBG, titleStyle } from "@/constants/styles";
 import { ArrowUpRight, Monitor } from "lucide-react";
 import SectionTitle from "../ui/SectionTitle";
 

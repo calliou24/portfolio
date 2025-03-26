@@ -1,4 +1,3 @@
-import { titleBG, titleStyle } from "@/constants/styles";
 import { techStackList } from "@/constants/tech-stacks";
 import { TechStackType } from "@/types/commonTypes";
 import { Code } from "lucide-react";
