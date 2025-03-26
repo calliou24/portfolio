@@ -2,16 +2,16 @@ export const services = [
   {
     title: "Web App Development",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec hendrerit, nisl vel placerat finibus, nisl nisl finibus nisl, vel finibus nisl nisl vel finibus.",
+      "I create full-stack web applications tailored to your needs, focusing on performance, scalability, and a seamless user experience.",
   },
   {
     title: "API Development & Integration",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec hendrerit, nisl vel placerat finibus, nisl nisl finibus nisl, vel finibus nisl nisl vel finibus.",
+      "I build and integrate reliable APIs to ensure smooth communication between systems, enhancing functionality and efficiency.",
   },
   {
     title: "UI/UX Design",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec hendrerit, nisl vel placerat finibus, nisl nisl finibus nisl, vel finibus nisl nisl vel finibus.",
+      "I design intuitive and user-friendly interfaces that prioritize usability, aesthetics, and a cohesive brand experience..",
   },
 ];

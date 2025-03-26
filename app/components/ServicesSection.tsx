@@ -2,7 +2,6 @@
 
 import { services } from "@/constants/servicies";
 import { Handshake } from "lucide-react";
-import * as motion from "motion/react-client";
 import SectionTitle from "../ui/SectionTitle";
 
 export default function ServicesSection() {
@@ -20,14 +19,14 @@ export default function ServicesSection() {
         </p>
       </header>
 
-      <ul className="mt-10 flex flex-col gap-10">
+      <ul className="mt-10 grid grid-cols-1 gap-10">
         {services.map((service, index) => (
-          <li key={index}>
-            <motion.div className="flex flex-col gap-5 ">
-              <h3 className="text-4xl font-bold">{service.title}</h3>
-              <p className="">{service.description}</p>
-              <div className="h-px w-full bg-neutral-400" />
-            </motion.div>
+          <li
+            key={index}
+            className="flex flex-col gap-5 overflow-hidden border-0 border-b border-neutral-400 py-10"
+          >
+            <h3 className="text-5xl font-bold w-fit">{service.title}</h3>
+            <p className="text-lg w-fit">{service.description}</p>
           </li>
         ))}
       </ul>

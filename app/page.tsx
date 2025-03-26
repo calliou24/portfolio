@@ -8,7 +8,7 @@ import TechStackSection from "./components/TechStackSection";
 export default function Home() {
   return (
     <main className="max-w-screen min-h-screen flex justify-center scroll-smooth">
-      <section className="w-11/12 ">
+      <section className="w-10/12 ">
         <FloatingMenu />
         <article className="h-screen">
           <ProfileDetails />

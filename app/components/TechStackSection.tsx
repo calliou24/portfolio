@@ -7,28 +7,26 @@ import SectionTitle from "../ui/SectionTitle";
 
 function TechStackList({ techStack }: { techStack: TechStackType[] }) {
   return (
-    <ul className="grid grid-cols-2 md:grid-cols-3 gap-5">
+    <ul className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 xl:grid-cols-5 gap-5">
       {techStack.map((tech) => (
         <li
           key={tech.propertyName}
-          className="p-2 border border-neutral-50 bg-neutral-50 shadow flex flex-col items-center gap-1"
+          className="p-2 border border-neutral-50 bg-neutral-50 shadow flex items-center gap-3"
         >
           <div
-            className={`aspect-square rounded ${tech.bgColor} w-10 h-10 grid place-items-center rounded-lg`}
+            className={`aspect-square rounded ${tech.bgColor} w-15 h-15 grid place-items-center rounded-lg`}
           >
             <Image
               className="rounded"
-              width={30}
-              height={30}
+              width={40}
+              height={40}
               alt={tech.name}
               src={tech.image}
             />
           </div>
-          <p className="flex flex-col gap-1 text-center">
+          <p className="flex flex-col gap-1 whitespace-nowrap overflow-hidden text-ellipsis">
             <span>{tech.name}</span>
-            <span className=" whitespace-nowrap overflow-hidden text-ellipsis text-xs text-neutral-700">
-              {tech.description}
-            </span>
+            <span className="text-xs text-neutral-700">{tech.description}</span>
           </p>
         </li>
       ))}
