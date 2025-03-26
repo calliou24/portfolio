@@ -36,7 +36,7 @@ function TechStackList({ techStack }: { techStack: TechStackType[] }) {
 
 export default function TechStackSection() {
   return (
-    <div className="flex flex-col gap-10">
+    <div className="flex flex-col gap-10" id="tech-stack">
       <header className="flex flex-col items-center justify-center">
         <h3 className={`${titleStyle} ${titleBG}`}>Tech Box</h3>
         <p className="text-neutral-700 mt-5 text-center">

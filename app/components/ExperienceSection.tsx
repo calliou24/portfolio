@@ -4,7 +4,7 @@ import { Dot } from "lucide-react";
 
 export default function ExperienceSection() {
   return (
-    <div>
+    <div id="experience">
       <header>
         <h3 className={`${titleStyle} ${titleBG}`}>Experience</h3>
         <p className="text-neutral-700 text-center mt-5">

@@ -89,7 +89,7 @@ const ProejctCard = ({
 
 export default function ProjectsSection() {
   return (
-    <div className="flex flex-col gap-10">
+    <div id="projects" className="flex flex-col gap-10">
       <header className="flex flex-col items-center justify-center w-full">
         <h3 className={`${titleStyle} ${titleBG}`}>Recent Projects</h3>
         <p className="text-neutral-700 text-center mt-5">

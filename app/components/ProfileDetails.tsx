@@ -4,7 +4,10 @@ import * as motion from "motion/react-client";
 
 export default function ProfileDetails() {
   return (
-    <div className="flex flex-col items-center justify-center h-full ">
+    <div
+      id="home"
+      className="flex flex-col items-center justify-center h-full "
+    >
       <header>
         <h1 className={titleStyle}>
           <motion.div
