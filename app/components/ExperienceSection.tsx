@@ -45,7 +45,7 @@ export default function ExperienceSection() {
               )}
               <p className="">{exp.date}</p>
             </div>
-            <ol className="list-disc mt-4 ml-5 grid gap-2">
+            <ol className="list-disc mt-6 ml-4 grid gap-5">
               {exp.bulletList.map((bullet, index) => (
                 <li
                   key={index}

@@ -25,7 +25,9 @@ export default function ServicesSection() {
             key={index}
             className="flex flex-col gap-5 overflow-hidden border-0 border-b border-neutral-400 py-10"
           >
-            <h3 className="text-5xl font-bold w-fit">{service.title}</h3>
+            <h3 className="text-3xl md:text-5xl font-bold w-fit">
+              {service.title}
+            </h3>
             <p className="text-lg w-fit">{service.description}</p>
           </li>
         ))}
