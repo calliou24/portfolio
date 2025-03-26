@@ -36,19 +36,12 @@ function TechStackList({ techStack }: { techStack: TechStackType[] }) {
 export default function TechStackSection() {
   return (
     <div className="flex flex-col gap-10" id="tech-stack">
-      <header className="flex flex-col w-full">
-        <div className="flex items-center justify-between gap-2">
-          <SectionTitle
-            title="Tech"
-            subtitle="Stack"
-            Icon={<Code className="size-20 text-neutral-200" />}
-          />
-        </div>
-        <p className="text-neutral-700 mt-5">
-          I'm proficient in a range of modern technologies that i use to build
-          highly functional solutions. These are some of my main technologies.
-        </p>
-      </header>
+      <SectionTitle
+        title="Tech"
+        subtitle="Stack"
+        description="I'm proficient in a range of modern technologies that i use to build highly functional solutions. These are some of my main technologies."
+        Icon={<Code className="size-20 text-neutral-200" />}
+      />
       <div className="flex flex-col gap-10">
         <div className="relative flex items-center">
           <div className="bg-neutral-300 w-full h-px absolute" />

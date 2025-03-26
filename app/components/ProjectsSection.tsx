@@ -90,17 +90,12 @@ const ProejctCard = ({
 export default function ProjectsSection() {
   return (
     <div id="projects" className="flex flex-col gap-10">
-      <header className="flex flex-col w-full">
-        <SectionTitle
-          title="Recent"
-          subtitle="Projects"
-          Icon={<Monitor className="size-20 text-neutral-200" />}
-        />
-        <p className="text-neutral-700 mt-5">
-          Check out some of my projects, created with love and dedication, each
-          one reflecting the passion and soul I poured into every detail.
-        </p>
-      </header>
+      <SectionTitle
+        title="Recent"
+        subtitle="Projects"
+        description="Check out some of my projects, created with love and dedication, each one reflecting the passion and soul I poured into every detail."
+        Icon={<Monitor className="size-20 text-neutral-200" />}
+      />
       <ul className="grid grid-cols-1 gap-10">
         {projects.map((project, index) => (
           <ProejctCard key={project.title} project={project} index={index} />

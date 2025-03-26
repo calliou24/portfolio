@@ -5,17 +5,12 @@ import SectionTitle from "../ui/SectionTitle";
 export default function ExperienceSection() {
   return (
     <div id="experience">
-      <header>
-        <SectionTitle
-          title="Explore"
-          subtitle="My Journey"
-          Icon={<Briefcase className="size-20 text-neutral-200" />}
-        />
-        <p className="text-neutral-700 mt-5">
-          Explore my journey through different experiences that have shaped my
-          skills, mindset, and passion for creating meaningful solutions.
-        </p>
-      </header>
+      <SectionTitle
+        title="Explore"
+        subtitle="My Journey"
+        description="Explore my journey through different experiences that have shaped my skills, mindset, and passion for creating meaningful solutions."
+        Icon={<Briefcase className="size-20 text-neutral-200" />}
+      />
 
       <ul
         className="mt-10 ml-10 h-fit relative flex flex-col gap-10"
