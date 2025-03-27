@@ -24,7 +24,7 @@ const sections = [
 
 export default function FloatingMenu() {
   return (
-    <div className="fixed bottom-5 left-0 w-full bg-transparent flex justify-center items-center z-100">
+    <div className="fixed bottom-5 left-0 w-full bg-transparent flex justify-center items-center z-1000">
       <nav className="w-fit h-full shadow-md border border-neutral-100 p-3 bg-white rounded-full flex items-center gap-3 relative">
         <Image
           src="/profile-picture.jpg"
