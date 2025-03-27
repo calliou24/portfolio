@@ -11,7 +11,6 @@ import SectionTitle from "../ui/SectionTitle";
 
 // framer-motion
 import { motion } from "framer-motion";
-import SpotlightCard from "../ui/SpotlightCard";
 
 const imageMotion = {
   default: { rotate: 0 },
