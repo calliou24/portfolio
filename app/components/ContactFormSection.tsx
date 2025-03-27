@@ -46,12 +46,13 @@ const InputField = ({
 };
 
 export default function ContactFormSection() {
-  const [state, handleSubmit] = useForm(
+  const [state, handleSubmit, reset] = useForm(
     process.env.NEXT_PUBLIC_FORMSPREE_ID ?? ""
   );
 
   const handleSubmitForm = async (e: FormEvent) => {
     e.preventDefault();
+    if (state.submitting || state.succeeded) return;
     await handleSubmit(e);
   };
 
@@ -103,6 +104,7 @@ export default function ContactFormSection() {
               variant="outline"
               type="reset"
               className=" w-40 rounded-full"
+              onClick={reset}
             >
               Clear
             </Button>
