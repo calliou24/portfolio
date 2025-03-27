@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Briefcase, Handshake, Monitor } from "lucide-react";
+import { Briefcase, Handshake, Mail, Monitor } from "lucide-react";
 import Image from "next/image";
 
 const sections = [
@@ -19,6 +19,11 @@ const sections = [
     name: "Projects",
     href: "projects",
     icon: <Monitor strokeWidth={2.5} />,
+  },
+  {
+    name: "Contact",
+    href: "contact",
+    icon: <Mail strokeWidth={2.5} />,
   },
 ];
 

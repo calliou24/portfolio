@@ -57,7 +57,7 @@ export default function ContactFormSection() {
   };
 
   return (
-    <div>
+    <div id="contact">
       <SectionTitle
         title="Let's"
         subtitle="Work Together!"
