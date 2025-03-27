@@ -88,7 +88,7 @@ export default function ContactFormSection() {
           <InputField
             textColor="text-purple-500"
             index={3}
-            label="What's your message?"
+            label="Leave your message"
             placeholder="Enter your message"
             name="message"
             type="text"
