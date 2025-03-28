@@ -114,12 +114,12 @@ export default function ServicesSection() {
             />
             <motion.div
               variants={textMotion}
-              className="flex flex-col gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 min-h-50"
+              className="flex flex-col items-center gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 min-h-40"
             >
               <h3 className="text-3xl md:text-3xl font-bold w-full text-center">
                 {service.title}
               </h3>
-              <p className=" text md:text-lg w-fit text-center self-end">
+              <p className="  md:text-lg w-fit text-center">
                 {service.description}
               </p>
               {isMd ? (
