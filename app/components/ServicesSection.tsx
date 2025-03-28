@@ -73,7 +73,7 @@ const InviewList = ({ service }: { service: ServiceType }) => {
       className="grid grid-cols-1 md:grid-cols-1 place-items-center gap-2 absolute left-0 -top-45 w-full h-full"
       initial="default"
       whileInView="hover"
-      viewport={{ amount: 1 }}
+      viewport={{ amount: 0.7 }}
     >
       {service.bulletPoints.map((bullet, index) => (
         <li
