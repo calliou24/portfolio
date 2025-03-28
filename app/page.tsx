@@ -8,6 +8,7 @@ import ProfileDetails from "./components/ProfileDetails";
 import ProjectsSection from "./components/ProjectsSection";
 import ServicesSection from "./components/ServicesSection";
 import TechStackSection from "./components/TechStackSection";
+import LanguageSelector from "./components/LanguageSelector";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <section className="w-11/12 max-w-5xl">
         <Toaster richColors position="top-center" />
         <FloatingMenu />
+        <LanguageSelector />
         <article className="h-screen">
           <ProfileDetails />
         </article>

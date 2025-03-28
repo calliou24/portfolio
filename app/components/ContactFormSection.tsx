@@ -11,6 +11,34 @@ import { Button } from "@/components/ui/button";
 //icon1
 import { Check, Mail } from "lucide-react";
 
+import { Languages } from "@/constants/languages";
+import { useLanguageStore } from "@/store/useLanguage";
+
+const dictionary = {
+  [Languages.EN]: {
+    title: "Let's",
+    subtitle: "Work Together!",
+    description:
+      "I'm here to help you with any questions or inquiries you may have.",
+    nameQuestion: "What's your name?",
+    emailQuestion: "What's your email?",
+    messageQuestion: "Leave your message",
+    submitButton: "Submit",
+    clearButton: "Clear",
+  },
+  [Languages.ES]: {
+    title: "Vamos",
+    subtitle: "Trabajemos juntos!",
+    description:
+      "Estoy aquí para ayudarte con cualquier pregunta o inquietud que tengas.",
+    nameQuestion: "¿Cuál es tu nombre?",
+    emailQuestion: "¿Cuál es tu correo?",
+    messageQuestion: "Déjame tu mensaje",
+    submitButton: "Enviar",
+    clearButton: "Limpiar",
+  },
+};
+
 const InputField = ({
   index,
   label,
@@ -56,12 +84,13 @@ export default function ContactFormSection() {
     await handleSubmit(e);
   };
 
+  const { language } = useLanguageStore();
   return (
     <div id="contact">
       <SectionTitle
-        title="Let's"
-        subtitle="Work Together!"
-        description="I'm here to help you with any questions or inquiries you may have."
+        title={dictionary[language].title}
+        subtitle={dictionary[language].subtitle}
+        description={dictionary[language].description}
         Icon={<Mail className="size-20 text-neutral-200" />}
       />
       <div className="grid gap-20 mt-10">
@@ -72,8 +101,8 @@ export default function ContactFormSection() {
           <InputField
             textColor="text-emerald-500"
             index={1}
-            label="What's your name?"
-            placeholder="Enter your name"
+            label={dictionary[language].nameQuestion}
+            placeholder="John Doe"
             name="name"
             type="text"
           />
@@ -81,16 +110,16 @@ export default function ContactFormSection() {
           <InputField
             textColor="text-blue-500"
             index={2}
-            label="What's your email?"
-            placeholder="Enter your email"
+            label={dictionary[language].emailQuestion}
+            placeholder="mail@example.com"
             name="email"
             type="email"
           />
           <InputField
             textColor="text-purple-500"
             index={3}
-            label="Leave your message"
-            placeholder="Enter your message"
+            label={dictionary[language].messageQuestion}
+            placeholder="..."
             name="message"
             type="text"
           />
@@ -106,7 +135,7 @@ export default function ContactFormSection() {
               className=" w-40 rounded-full"
               onClick={reset}
             >
-              Clear
+              {dictionary[language].clearButton}
             </Button>
             <Button
               type="submit"
@@ -116,14 +145,16 @@ export default function ContactFormSection() {
               disabled={state.submitting}
             >
               {state.submitting ? (
-                <>Submitting...</>
+                "..."
               ) : state.succeeded ? (
                 <>
-                  <Check className="size-4" /> Submitted
+                  <Check className="size-4" />{" "}
+                  {dictionary[language].submitButton}
                 </>
               ) : (
                 <>
-                  <Mail className="size-4" /> Submit
+                  <Mail className="size-4" />{" "}
+                  {dictionary[language].submitButton}
                 </>
               )}
             </Button>

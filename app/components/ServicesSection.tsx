@@ -18,6 +18,8 @@ import { useMediaQuery } from "@/hooks/useMediaQuery";
 
 //types
 import { ServiceType } from "@/types/commonTypes";
+import { Languages } from "@/constants/languages";
+import { useLanguageStore } from "@/store/useLanguage";
 
 const imageMotion = {
   default: {},
@@ -58,7 +60,23 @@ const bulletMotion = {
   hover: { opacity: 1, height: "auto" },
 };
 
+const dictionary = {
+  [Languages.EN]: {
+    title: "Services",
+    subtitle: "That I Offer",
+    description:
+      "Here's a snapshot of the services I offer, tailored to help you achieve your goals.",
+  },
+  [Languages.ES]: {
+    title: "Servicios",
+    subtitle: "Que Ofrezco",
+    description:
+      "A continuación, te presento un resumen de los servicios que ofrezco, adaptados para ayudarte a lograr tus objetivos.",
+  },
+};
+
 const HoverList = ({ service }: { service: ServiceType }) => {
+  const { language } = useLanguageStore();
   return (
     <motion.ul
       variants={bulletMotion}
@@ -67,8 +85,8 @@ const HoverList = ({ service }: { service: ServiceType }) => {
       {service.bulletPoints.map((bullet, index) => (
         <li
           className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
-          key={bullet}
-          dangerouslySetInnerHTML={{ __html: bullet }}
+          key={bullet[language]}
+          dangerouslySetInnerHTML={{ __html: bullet[language] }}
         ></li>
       ))}
     </motion.ul>
@@ -76,6 +94,7 @@ const HoverList = ({ service }: { service: ServiceType }) => {
 };
 
 const InviewList = ({ service }: { service: ServiceType }) => {
+  const { language } = useLanguageStore();
   return (
     <motion.ul
       variants={bulletMotion}
@@ -87,8 +106,8 @@ const InviewList = ({ service }: { service: ServiceType }) => {
       {service.bulletPoints.map((bullet, index) => (
         <li
           className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
-          key={bullet}
-          dangerouslySetInnerHTML={{ __html: bullet }}
+          key={bullet[language]}
+          dangerouslySetInnerHTML={{ __html: bullet[language] }}
         ></li>
       ))}
     </motion.ul>
@@ -97,13 +116,14 @@ const InviewList = ({ service }: { service: ServiceType }) => {
 
 export default function ServicesSection() {
   const isMd = useMediaQuery("(width <= 64rem)");
+  const { language } = useLanguageStore();
   const textResponsiveVariants = useMemo(() => textMotion(isMd), [isMd]);
   return (
     <div id="services">
       <SectionTitle
-        title="Services"
-        subtitle="That I Offer"
-        description="Here's a snapshot of the services I offer, tailored to help you achieve your goals."
+        title={dictionary[language].title}
+        subtitle={dictionary[language].subtitle}
+        description={dictionary[language].description}
         Icon={<Handshake className="size-20 text-neutral-200" />}
       />
 
@@ -119,7 +139,7 @@ export default function ServicesSection() {
             <motion.img
               src={service.image}
               className="object-scale-down w-full rounded-tl-xl rounded-tr-xl aspect-5/2"
-              alt={service.title}
+              alt={service.title[language]}
               variants={imageMotion}
             />
             <motion.div
@@ -127,10 +147,10 @@ export default function ServicesSection() {
               className="flex flex-col items-center gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 min-h-40"
             >
               <h3 className="text-3xl md:text-4xl font-bold w-full text-center">
-                {service.title}
+                {service.title[language]}
               </h3>
               <p className="  md:text-lg w-fit text-center">
-                {service.description}
+                {service.description[language]}
               </p>
               {isMd ? (
                 <InviewList service={service} />

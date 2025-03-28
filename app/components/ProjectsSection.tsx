@@ -19,8 +19,25 @@ import { ProjectType } from "@/types/commonTypes";
 // styles
 import { ArrowUpRight, Monitor } from "lucide-react";
 import SectionTitle from "../ui/SectionTitle";
+import { Languages } from "@/constants/languages";
+import { useLanguageStore } from "@/store/useLanguage";
 
 // motion
+
+const dictionary = {
+  [Languages.EN]: {
+    title: "Projects",
+    subtitle: "That I’ve Built",
+    description:
+      "Here's a snapshot of the projects I've created, showcasing my skills and passion for building impactful solutions.",
+  },
+  [Languages.ES]: {
+    title: "Proyectos",
+    subtitle: "Que He Construido",
+    description:
+      "A continuación, te presento un resumen de los proyectos que he creado, exhibiendo mis habilidades y pasión por construir soluciones impactantes.",
+  },
+};
 
 const ProejctCard = ({
   project,
@@ -29,13 +46,14 @@ const ProejctCard = ({
   project: ProjectType;
   index: number;
 }) => {
+  const { language } = useLanguageStore();
   return (
     <li id={"project-card-" + project.propertyName} className="relative">
       <SpotlightCard className="w-full rounded-xl overflow-hidden border border-neutral-100 shadow bg-stone-50">
         <header className="p-5 flex flex-col gap-5 bg-transparent mt-5">
           <h4 className="text-4xl font-bold w-fit">{project.title}</h4>
           <div className="text-md flex flex-col gap-5">
-            <p>{project.description} </p>
+            <p>{project.description[language]} </p>
             <div className="flex gap-5">
               <a
                 href={project.link}
@@ -88,17 +106,23 @@ const ProejctCard = ({
 };
 
 export default function ProjectsSection() {
+  const { language } = useLanguageStore();
   return (
     <div id="projects" className="flex flex-col gap-10">
       <SectionTitle
-        title="Recent"
-        subtitle="Projects"
-        description="Check out some of my projects, created with love and dedication, each one reflecting the passion and soul I poured into every detail."
+        title={dictionary[language].title}
+        subtitle={dictionary[language].subtitle}
+        description={dictionary[language].description}
         Icon={<Monitor className="size-20 text-neutral-200" />}
       />
+
       <ul className="grid grid-cols-1 gap-10">
         {projects.map((project, index) => (
-          <ProejctCard key={project.title} project={project} index={index} />
+          <ProejctCard
+            key={project.propertyName}
+            project={project}
+            index={index}
+          />
         ))}
       </ul>
     </div>

@@ -1,14 +1,33 @@
+"use client";
 import { experience } from "@/constants/experience";
 import { Briefcase, Dot } from "lucide-react";
 import SectionTitle from "../ui/SectionTitle";
+import { Languages } from "@/constants/languages";
+import { useLanguageStore } from "@/store/useLanguage";
+
+const dictionary = {
+  [Languages.EN]: {
+    title: "Explore",
+    subtitle: "My Journey",
+    description:
+      "Explore my journey through different experiences that have shaped my skills, mindset, and passion for creating meaningful solutions.",
+  },
+  [Languages.ES]: {
+    title: "Explorar",
+    subtitle: "Mi Viaje",
+    description:
+      "Explora mi viaje a través de diferentes experiencias que han formado mis habilidades, mindset y pasión por crear soluciones significativas.",
+  },
+};
 
 export default function ExperienceSection() {
+  const { language } = useLanguageStore();
   return (
     <div id="experience">
       <SectionTitle
-        title="Explore"
-        subtitle="My Journey"
-        description="Explore my journey through different experiences that have shaped my skills, mindset, and passion for creating meaningful solutions."
+        title={dictionary[language].title}
+        subtitle={dictionary[language].subtitle}
+        description={dictionary[language].description}
         Icon={<Briefcase className="size-20 text-neutral-200" />}
       />
 
@@ -22,7 +41,7 @@ export default function ExperienceSection() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 relative">
                 <Dot className="size-15 text-emerald-400 absolute left-[-50px]" />
-                <p className="text-lg font-semibold">{exp.title}</p>
+                <p className="text-lg font-semibold">{exp.title[language]}</p>
               </div>
             </div>
             <div className="flex items-center justify-between gap-2">
@@ -38,13 +57,13 @@ export default function ExperienceSection() {
               ) : (
                 <div />
               )}
-              <p className="">{exp.date}</p>
+              <p className="">{exp.date[language]}</p>
             </div>
             <ol className="list-disc mt-6 ml-4 grid gap-5">
               {exp.bulletList.map((bullet, index) => (
                 <li
                   key={index}
-                  dangerouslySetInnerHTML={{ __html: bullet }}
+                  dangerouslySetInnerHTML={{ __html: bullet[language] }}
                 ></li>
               ))}
             </ol>
