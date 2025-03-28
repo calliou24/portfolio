@@ -1,8 +1,13 @@
+"use client";
 import { titleBG, titleStyle } from "@/constants/styles";
 import { Dot } from "lucide-react";
 import * as motion from "motion/react-client";
 
 export default function ProfileDetails() {
+  const handleDownloadResume = () => {
+    window.open("/resume.pdf", "_blank");
+  };
+
   return (
     <div
       id="home"
@@ -51,7 +56,10 @@ export default function ProfileDetails() {
           Available for Work
         </span>
 
-        <button className="font-semibold flex items-center gap-2 bg-gradient bg-gradient-to-r from-blue-500  to-purple-500 bg-clip-text text-transparent transition-all hover:scale-105 ">
+        <button
+          onClick={handleDownloadResume}
+          className="font-semibold flex items-center gap-2 bg-gradient bg-gradient-to-r from-blue-500  to-blue-800 bg-clip-text text-transparent transition-all hover:scale-105 "
+        >
           Download CV
         </button>
       </p>
