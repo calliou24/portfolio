@@ -15,7 +15,7 @@ export default function Home() {
     <main className="max-w-screen min-h-screen flex justify-center scroll-smooth">
       <section className="w-11/12 max-w-5xl">
         <Toaster richColors position="top-center" />
-        <FloatingMenu />
+        {/* <FloatingMenu /> */}
         <LanguageSelector />
         <article className="h-screen">
           <ProfileDetails />
