@@ -18,7 +18,7 @@ const dictionary = {
   [Languages.ES]: {
     description:
       "Soy Alexis Ortega. Un desarrollador de software apasionado que transforma ideas en realidad a través del código. Creo aplicaciones funcionales, impactantes y de usuario que inspiran e innovan.",
-    titlePrefix: "Construyendo",
+    titlePrefix: "Creando",
     title: "Software de Calidad",
     greeting: "Hola",
     availableForWork: "Disponible para Trabajo",

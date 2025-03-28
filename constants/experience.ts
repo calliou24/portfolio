@@ -55,7 +55,7 @@ export const experience: ExperienceType[] = [
         [Languages.EN]:
           "Primarily self-taught through <b>reading</b> and <b>content from industry professionals</b>.",
         [Languages.ES]:
-          "Primariamente autodidacta a través de <b>lectura</b> y <b>contenidos de profesionales de la industria</b>.",
+          "Principalmente autodidacta a través de <b>lectura</b> y <b>contenidos de profesionales de la industria</b>.",
       },
       {
         [Languages.EN]:

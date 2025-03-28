@@ -33,7 +33,7 @@ const dictionary = {
   },
   [Languages.ES]: {
     title: "Proyectos",
-    subtitle: "Que He Construido",
+    subtitle: "Construidos",
     description:
       "A continuación, te presento un resumen de los proyectos que he creado, exhibiendo mis habilidades y pasión por construir soluciones impactantes.",
   },
