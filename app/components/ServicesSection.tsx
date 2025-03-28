@@ -46,7 +46,12 @@ const colorsPerIndex = [
 
 const bulletMotion = {
   default: { opacity: 0, height: 0 },
-  hover: { opacity: 1, height: "auto", transition: { duration: 0.2 } },
+  hover: { opacity: 1, height: "auto" },
+};
+
+const buttonMotion = {
+  default: { display: "none", height: 0 },
+  hover: { display: "block", height: "auto" },
 };
 
 const HoverList = ({ service }: { service: ServiceType }) => {
@@ -70,10 +75,10 @@ const InviewList = ({ service }: { service: ServiceType }) => {
   return (
     <motion.ul
       variants={bulletMotion}
-      className="grid grid-cols-1 md:grid-cols-1 place-items-center gap-2 absolute left-0 -top-45 w-full h-full"
+      className="gap-2 absolute left-0  w-full h-full -top-45 flex flex-col items-center justify-center"
       initial="default"
       whileInView="hover"
-      viewport={{ amount: 0.7 }}
+      viewport={{ amount: 1 }}
     >
       {service.bulletPoints.map((bullet, index) => (
         <li
