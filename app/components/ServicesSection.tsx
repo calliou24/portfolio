@@ -11,26 +11,83 @@ import SectionTitle from "../ui/SectionTitle";
 
 // framer-motion
 import { motion } from "framer-motion";
+import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { ServiceType } from "@/types/commonTypes";
 
 const imageMotion = {
   default: { rotate: 0 },
 
   hover: {
-    y: -10,
+    // y: -10,
     transition: {
       duration: 0.2,
       type: "tween",
       ease: "easeOut",
     },
+    filter: "blur(10px)",
   },
 };
 
 const textMotion = {
   default: { boxShadow: "none" },
-  hover: { boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)", y: 30 },
+  hover: {
+    boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)",
+    y: -30,
+    backgroundColor: "rgb(255, 255, 255, 0.9)",
+  },
+};
+
+const colorsPerIndex = [
+  "bg-indigo-500",
+  "bg-violet-500",
+  "bg-green-500",
+  "bg-cyan-500",
+];
+
+const bulletMotion = {
+  default: { opacity: 0, height: 0 },
+  hover: { opacity: 1, height: "auto", transition: { duration: 0.2 } },
+};
+
+const HoverList = ({ service }: { service: ServiceType }) => {
+  return (
+    <motion.ul
+      variants={bulletMotion}
+      className="grid grid-cols-1 md:grid-cols-1 place-items-center gap-2 absolute left-0 -top-45 w-full h-full"
+    >
+      {service.bulletPoints.map((bullet, index) => (
+        <li
+          className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
+          key={index}
+          dangerouslySetInnerHTML={{ __html: bullet }}
+        ></li>
+      ))}
+    </motion.ul>
+  );
+};
+
+const InviewList = ({ service }: { service: ServiceType }) => {
+  return (
+    <motion.ul
+      variants={bulletMotion}
+      className="grid grid-cols-1 md:grid-cols-1 place-items-center gap-2 absolute left-0 -top-45 w-full h-full"
+      initial="default"
+      whileInView="hover"
+      viewport={{ amount: 1 }}
+    >
+      {service.bulletPoints.map((bullet, index) => (
+        <li
+          className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
+          key={index}
+          dangerouslySetInnerHTML={{ __html: bullet }}
+        ></li>
+      ))}
+    </motion.ul>
+  );
 };
 
 export default function ServicesSection() {
+  const isMd = useMediaQuery("(width <= 64rem)");
   return (
     <div id="services">
       <SectionTitle
@@ -40,13 +97,14 @@ export default function ServicesSection() {
         Icon={<Handshake className="size-20 text-neutral-200" />}
       />
 
-      <ul className="mt-10 grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-9">
+      <ul className="mt-15 grid grid-cols-1 lg:grid-cols-2 gap-15 md:gap-10">
         {services.map((service, index) => (
           <motion.li
             key={index}
             className="grid rounded-xl relative "
             initial="default"
             whileHover="hover"
+            {...(isMd && { whileInView: "hover", viewport: { amount: 1 } })}
           >
             <motion.img
               src={service.image}
@@ -56,14 +114,19 @@ export default function ServicesSection() {
             />
             <motion.div
               variants={textMotion}
-              className="flex flex-col gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 h-50"
+              className="flex flex-col gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 min-h-50"
             >
               <h3 className="text-3xl md:text-3xl font-bold w-full text-center">
                 {service.title}
               </h3>
-              <p className=" text-lg w-fit text-center self-end">
+              <p className=" text md:text-lg w-fit text-center self-end">
                 {service.description}
               </p>
+              {isMd ? (
+                <InviewList service={service} />
+              ) : (
+                <HoverList service={service} />
+              )}
             </motion.div>
           </motion.li>
         ))}

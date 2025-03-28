@@ -14,3 +14,10 @@ export type ProjectType = {
   images: string[];
   link: string;
 };
+
+export type ServiceType = {
+  title: string;
+  description: string;
+  image: string;
+  bulletPoints: string[];
+};
