@@ -1,4 +1,5 @@
 "use client";
+import { useMemo } from "react";
 
 // constants
 import { services } from "@/constants/servicies";
@@ -11,30 +12,38 @@ import SectionTitle from "../ui/SectionTitle";
 
 // framer-motion
 import { motion } from "framer-motion";
+
+//hooks
 import { useMediaQuery } from "@/hooks/useMediaQuery";
+
+//types
 import { ServiceType } from "@/types/commonTypes";
 
 const imageMotion = {
-  default: { rotate: 0 },
-
+  default: {},
   hover: {
-    // y: -10,
-    transition: {
-      duration: 0.2,
-      type: "tween",
-      ease: "easeOut",
-    },
     filter: "blur(10px)",
   },
 };
 
-const textMotion = {
-  default: { boxShadow: "none" },
-  hover: {
-    boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)",
-    y: -30,
-    backgroundColor: "rgb(255, 255, 255, 0.9)",
-  },
+const textMotion = (isMd: boolean) => {
+  if (isMd) {
+    return {
+      default: { boxShadow: "none" },
+      hover: {
+        boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)",
+        backgroundColor: "rgb(255, 255, 255, 0.9)",
+      },
+    };
+  }
+  return {
+    default: { boxShadow: "none" },
+    hover: {
+      boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)",
+      y: -30,
+      backgroundColor: "rgb(255, 255, 255, 0.9)",
+    },
+  };
 };
 
 const colorsPerIndex = [
@@ -47,11 +56,6 @@ const colorsPerIndex = [
 const bulletMotion = {
   default: { opacity: 0, height: 0 },
   hover: { opacity: 1, height: "auto" },
-};
-
-const buttonMotion = {
-  default: { display: "none", height: 0 },
-  hover: { display: "block", height: "auto" },
 };
 
 const HoverList = ({ service }: { service: ServiceType }) => {
@@ -93,6 +97,7 @@ const InviewList = ({ service }: { service: ServiceType }) => {
 
 export default function ServicesSection() {
   const isMd = useMediaQuery("(width <= 64rem)");
+  const textResponsiveVariants = useMemo(() => textMotion(isMd), [isMd]);
   return (
     <div id="services">
       <SectionTitle
@@ -118,10 +123,10 @@ export default function ServicesSection() {
               variants={imageMotion}
             />
             <motion.div
-              variants={textMotion}
+              variants={textResponsiveVariants}
               className="flex flex-col items-center gap-5 z-100 bg-white border  p-5 rounded-xl relative -top-10 min-h-40"
             >
-              <h3 className="text-3xl md:text-3xl font-bold w-full text-center">
+              <h3 className="text-3xl md:text-4xl font-bold w-full text-center">
                 {service.title}
               </h3>
               <p className="  md:text-lg w-fit text-center">
