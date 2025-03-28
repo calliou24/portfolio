@@ -82,7 +82,7 @@ const InviewList = ({ service }: { service: ServiceType }) => {
       className="gap-2 absolute left-0  w-full h-full -top-45 flex flex-col items-center justify-center"
       initial="default"
       whileInView="hover"
-      viewport={{ amount: 1 }}
+      viewport={{ amount: 0.2, once: true }}
     >
       {service.bulletPoints.map((bullet, index) => (
         <li
