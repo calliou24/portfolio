@@ -1,8 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Languages } from "@/constants/languages";
-import { useLanguageStore } from "@/store/useLanguage";
 import { Briefcase, Handshake, Mail, Monitor } from "lucide-react";
 import Image from "next/image";
 

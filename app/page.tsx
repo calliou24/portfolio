@@ -3,7 +3,6 @@ import { Toaster } from "sonner";
 // components
 import ContactFormSection from "./components/ContactFormSection";
 import ExperienceSection from "./components/ExperienceSection";
-import FloatingMenu from "./components/FloatingMenu";
 import ProfileDetails from "./components/ProfileDetails";
 import ProjectsSection from "./components/ProjectsSection";
 import ServicesSection from "./components/ServicesSection";
