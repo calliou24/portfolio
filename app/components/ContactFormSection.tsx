@@ -13,6 +13,7 @@ import { Check, Mail } from "lucide-react";
 
 import { Languages } from "@/constants/languages";
 import { useLanguageStore } from "@/store/useLanguage";
+import Image from "next/image";
 
 const dictionary = {
   [Languages.EN]: {
@@ -169,7 +170,13 @@ export default function ContactFormSection() {
                 target="_blank"
                 rel="noreferrer nofollow noopener"
               >
-                <img className="w-10" src="/socials/github.webp" alt="github" />
+                <Image
+                  width={40}
+                  height={40}
+                  className="w-10"
+                  src="/socials/github.webp"
+                  alt="github"
+                />
               </a>
             </li>
             <li>
@@ -178,7 +185,9 @@ export default function ContactFormSection() {
                 target="_blank"
                 rel="noreferrer nofollow noopener"
               >
-                <img
+                <Image
+                  width={40}
+                  height={40}
                   className="w-10"
                   src="/socials/linkedin.webp"
                   alt="linkedin"
