@@ -13,8 +13,8 @@ const dictionary = {
       "Explore my journey through different experiences that have shaped my skills, mindset, and passion for creating meaningful solutions.",
   },
   [Languages.ES]: {
-    title: "Explorar",
-    subtitle: "Mi Viaje",
+    title: "Línea",
+    subtitle: "De Tiempo",
     description:
       "Explora mi viaje a través de diferentes experiencias que han formado mis habilidades, mindset y pasión por crear soluciones significativas.",
   },
