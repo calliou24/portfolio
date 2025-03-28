@@ -9,18 +9,7 @@ import SectionTitle from "../ui/SectionTitle";
 import { Button } from "@/components/ui/button";
 
 //icon1
-import {
-  Check,
-  GitBranch,
-  Github,
-  Instagram,
-  Linkedin,
-  LucideLinkedin,
-  Mail,
-  Phone,
-  Twitter,
-  X,
-} from "lucide-react";
+import { Check, Mail } from "lucide-react";
 
 const InputField = ({
   index,
