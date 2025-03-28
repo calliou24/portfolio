@@ -41,7 +41,7 @@ const textMotion = (isMd: boolean) => {
     hover: {
       boxShadow: "0px 0px 0px 5px rgba(0, 0, 0, 0.1)",
       y: -30,
-      backgroundColor: "rgb(255, 255, 255, 0.9)",
+      backgroundColor: "rgb(255, 255, 255, 0.5)",
     },
   };
 };
@@ -107,7 +107,7 @@ export default function ServicesSection() {
         Icon={<Handshake className="size-20 text-neutral-200" />}
       />
 
-      <ul className="mt-15 grid grid-cols-1 lg:grid-cols-2 gap-15 md:gap-10">
+      <ul className="mt-15 grid grid-cols-1 lg:grid-cols-1 gap-15 md:gap-10">
         {services.map((service, index) => (
           <motion.li
             key={index}

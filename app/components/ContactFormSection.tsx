@@ -9,7 +9,18 @@ import SectionTitle from "../ui/SectionTitle";
 import { Button } from "@/components/ui/button";
 
 //icon1
-import { Check, Mail } from "lucide-react";
+import {
+  Check,
+  GitBranch,
+  Github,
+  Instagram,
+  Linkedin,
+  LucideLinkedin,
+  Mail,
+  Phone,
+  Twitter,
+  X,
+} from "lucide-react";
 
 const InputField = ({
   index,
@@ -64,7 +75,7 @@ export default function ContactFormSection() {
         description="I'm here to help you with any questions or inquiries you may have."
         Icon={<Mail className="size-20 text-neutral-200" />}
       />
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mt-10">
+      <div className="grid gap-20 mt-10">
         <form
           onSubmit={(e) => handleSubmitForm(e)}
           className="flex flex-col gap-5"
@@ -129,6 +140,36 @@ export default function ContactFormSection() {
             </Button>
           </footer>
         </form>
+        <div className="flex flex-col items-center gap-5">
+          {/* <p className="text-xl">Socials</p> */}
+          <ul className="flex items-center justify-center gap-5">
+            <li>
+              <a
+                href="https://github.com/calliou24"
+                target="_blank"
+                rel="noreferrer nofollow noopener"
+              >
+                <img className="w-10" src="/socials/github.webp" alt="github" />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/angel-alexis-ortega-reyes-2156b6225/"
+                target="_blank"
+                rel="noreferrer nofollow noopener"
+              >
+                <img
+                  className="w-10"
+                  src="/socials/linkedin.webp"
+                  alt="linkedin"
+                />
+              </a>
+            </li>
+          </ul>
+          <p className="flex items-center gap-2 text-neutral-700">
+            oretagalexis@gmail.com - +52 5616371209
+          </p>
+        </div>
       </div>
     </div>
   );
