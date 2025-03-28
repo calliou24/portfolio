@@ -58,7 +58,7 @@ const HoverList = ({ service }: { service: ServiceType }) => {
       {service.bulletPoints.map((bullet, index) => (
         <li
           className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
-          key={index}
+          key={bullet}
           dangerouslySetInnerHTML={{ __html: bullet }}
         ></li>
       ))}
@@ -78,7 +78,7 @@ const InviewList = ({ service }: { service: ServiceType }) => {
       {service.bulletPoints.map((bullet, index) => (
         <li
           className={`text-center text-md p-2 font-semibold rounded text-white ${colorsPerIndex[index]} rotate-2 w-fit`}
-          key={index}
+          key={bullet}
           dangerouslySetInnerHTML={{ __html: bullet }}
         ></li>
       ))}
