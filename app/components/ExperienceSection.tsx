@@ -1,4 +1,5 @@
 "use client";
+
 import { experience } from "@/constants/experience";
 import { Briefcase, Dot } from "lucide-react";
 import SectionTitle from "../ui/SectionTitle";
@@ -40,7 +41,7 @@ export default function ExperienceSection() {
           <li key={index}>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 relative">
-                <Dot className="size-15 text-emerald-400 absolute left-[-50px]" />
+                <Dot className={`size-15 absolute left-[-50px] ${exp.active ? 'text-emerald-400' : 'text-neutral-200'}`} />
                 <p className="text-lg font-semibold">{exp.title[language]}</p>
               </div>
             </div>

@@ -4,13 +4,58 @@ import { ExperienceType } from "@/types/commonTypes";
 export const experience: ExperienceType[] = [
   {
     title: {
+      [Languages.EN]: "Full Stack Developer (Principal Golang)",
+      [Languages.ES]: "Desarrollador Full Stack (Principal Golang)",
+    },
+    company: "Alus",
+    date: {
+      [Languages.EN]: "2025 - Present",
+      [Languages.ES]: "2025 - Presente",
+    },
+    bulletList: [
+      {
+        [Languages.EN]:
+          "Maintaining and adding features to a complete benefits platform where companies can offer an internal e-commerce to their employees through a point-based system.",
+        [Languages.ES]:
+          "Mantenimiento y desarrollo de nuevas funcionalidades para una plataforma de beneficios que permite a las empresas ofrecer un e-commerce interno a sus empleados mediante un sistema de puntos.",
+      },
+      {
+        [Languages.EN]:
+          "Working mainly with <b>Golang microservices</b> and <b>API Gateway</b>, improving system performance, scalability and resilience.",
+        [Languages.ES]:
+          "Trabajo principalmente con <b>microservicios en Golang</b> y <b>API Gateway</b>, mejorando el rendimiento, la escalabilidad y la resiliencia del sistema.",
+      },
+      {
+        [Languages.EN]:
+          "Constantly optimizing and improving the <b>database infrastructure</b> and <b>backend services</b>.",
+        [Languages.ES]:
+          "Optimización constante y mejora de la <b>infraestructura de base de datos</b> y de los <b>servicios backend</b>.",
+      },
+      {
+        [Languages.EN]:
+          "Maintaining and enhancing the <b>frontend application</b> built with <b>AngularJS</b>.",
+        [Languages.ES]:
+          "Mantenimiento y mejoras de la <b>aplicación frontend</b> desarrollada con <b>AngularJS</b>.",
+      },
+      {
+        [Languages.EN]:
+          "Participating as a <b>senior developer</b> in requirement analysis, technical proposals, and continuous product improvements.",
+        [Languages.ES]:
+          "Participación como <b>desarrollador senior</b> en el análisis de requerimientos, propuestas técnicas y mejoras continuas del producto.",
+      },
+    ],
+    link: "https://www.alus.com.mx/",
+    active: true,
+  },
+  {
+    title: {
       [Languages.EN]: "FrontEnd Developer",
       [Languages.ES]: "Desarrollador FrontEnd",
     },
-    company: "KOSMOS",
+    company: "Kosmos",
     date: {
-      [Languages.EN]: "2022 - Present",
-      [Languages.ES]: "2022 - Presente",
+      [Languages.EN]: "2022 - 2025",
+      [Languages.ES]: "2022 - 2025",
     },
     bulletList: [
       {
@@ -51,6 +96,7 @@ export const experience: ExperienceType[] = [
       },
     ],
     link: "https://kosmos.la/",
+    active: false,
   },
   {
     title: {
@@ -100,5 +146,6 @@ export const experience: ExperienceType[] = [
           "Familiarizado con el <b>control de versiones</b> usando <b>Git/GitHub</b>, aplicando constantemente las mejores prácticas de la industria para la mejora continua.",
       },
     ],
+    active: false,
   },
 ];

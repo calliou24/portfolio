@@ -28,4 +28,5 @@ export type ExperienceType = {
   date: { [key: string]: string };
   bulletList: { [key: string]: string }[];
   link?: string;
+  active: boolean;
 };

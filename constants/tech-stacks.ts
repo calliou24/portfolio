@@ -4,6 +4,26 @@ import { Languages } from "./languages";
 export const techStackList: Record<string, TechStackType[]> = {
   frontend: [
     {
+      name: "TypeScript",
+      propertyName: "typescript",
+      description: {
+        [Languages.EN]: "Static types features",
+        [Languages.ES]: "Características de tipos estáticos",
+      },
+      bgColor: "bg-[#3178C6]/5",
+      image: "/app-icons/typescript.webp",
+    },
+    {
+      name: "JavaScript",
+      propertyName: "javascript",
+      description: {
+        [Languages.EN]: "Dynamic types features",
+        [Languages.ES]: "Características de tipos dinámicos",
+      },
+      bgColor: "bg-[#f0dc4e]/5",
+      image: "/app-icons/javascript.webp",
+    },
+    {
       name: "React",
       propertyName: "react",
       description: {
@@ -24,6 +44,16 @@ export const techStackList: Record<string, TechStackType[]> = {
       image: "/app-icons/nextjs.webp",
     },
     {
+      name: "AngularJS",
+      propertyName: "angularjs",
+      description: {
+        [Languages.EN]: "Javascript framkework",
+        [Languages.ES]: "Javascript framkework",
+      },
+      bgColor: "bg-[#B52E31]/5",
+      image: "/app-icons/angularjs.webp",
+    },
+    {
       name: "Tailwind",
       propertyName: "tailwind",
       description: {
@@ -33,26 +63,8 @@ export const techStackList: Record<string, TechStackType[]> = {
       bgColor: "bg-[#3178C6]/5",
       image: "/app-icons/tailwind.webp",
     },
-    {
-      name: "TypeScript",
-      propertyName: "typescript",
-      description: {
-        [Languages.EN]: "Static types features",
-        [Languages.ES]: "Características de tipos estáticos",
-      },
-      bgColor: "bg-[#3178C6]/5",
-      image: "/app-icons/typescript.webp",
-    },
-    {
-      name: "JavaScript",
-      propertyName: "javascript",
-      description: {
-        [Languages.EN]: "Dynamic types features",
-        [Languages.ES]: "Características de tipos dinámicos",
-      },
-      bgColor: "bg-[#f0dc4e]/5",
-      image: "/app-icons/javascript.webp",
-    },
+
+
   ],
   backend: [
     {
