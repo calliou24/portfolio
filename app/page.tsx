@@ -9,6 +9,8 @@ import ServicesSection from "./components/ServicesSection";
 import TechStackSection from "./components/TechStackSection";
 import LanguageSelector from "./components/LanguageSelector";
 
+export const revalidate = 3600;
+
 export default function Home() {
   return (
     <main className="max-w-screen min-h-screen flex justify-center scroll-smooth">
