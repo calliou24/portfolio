@@ -8,7 +8,7 @@ import * as motion from "motion/react-client";
 const dictionary = {
   [Languages.EN]: {
     description:
-      "I'm Alexis Ortega. A passionate Software Developer that turn ideas into reality through code. I create functional, impactful, and user-friendly applications that inspire and innovate.",
+      "I'm Alexis Reyes. A passionate Software Developer that turn ideas into reality through code. I create functional, impactful, and user-friendly applications that inspire and innovate.",
     titlePrefix: "Building",
     title: "Quality Software Solutions",
     greeting: "Hi",
@@ -17,7 +17,7 @@ const dictionary = {
   },
   [Languages.ES]: {
     description:
-      "Soy Alexis Ortega. Un desarrollador de software apasionado que transforma ideas en realidad a través del código. Creo aplicaciones funcionales, impactantes y de usuario que inspiran e innovan.",
+      "Soy Alexis Reyes. Un desarrollador de software apasionado que transforma ideas en realidad a través del código. Creo aplicaciones funcionales, impactantes y de usuario que inspiran e innovan.",
     titlePrefix: "Creando",
     title: "Software de Calidad",
     greeting: "Hola",

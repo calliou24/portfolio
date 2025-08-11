@@ -8,7 +8,7 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function TwitterImage() {
-  const title = "Alexis Ortega — Full Stack Developer";
+  const title = "Alexis Reyes — Full Stack Developer";
   return new ImageResponse(
     (
       <div

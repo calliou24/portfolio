@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import { instrumentSans } from "./fonts";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
-const siteName = "Alexis Ortega";
-const siteTitle = "Alexis Ortega — Full Stack Developer";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alexisreyes.dev";
+const siteName = "Alexis Reyes";
+const siteTitle = "Alexis Reyes — Full Stack Developer";
 const siteDescription =
   "Full Stack Developer specializing in modern web apps, performance, and UX. Portfolio, services, experience, and contact information.";
 
@@ -12,22 +12,28 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | Alexis Ortega",
+    template: "%s | Alexis Reyes",
   },
   description: siteDescription,
   keywords: [
-    "Alexis Ortega",
+    "Alexis Reyes",
     "Full Stack Developer",
+    "Software Engineer",
     "Web Developer",
     "React",
     "Next.js",
     "TypeScript",
     "Node.js",
+    "Tailwind CSS",
+    "Zustand",
+    "Embla Carousel",
     "Portfolio",
+    "Desarrollador Full Stack",
+    "Desarrollador Web",
   ],
-  authors: [{ name: "Alexis Ortega" }],
-  creator: "Alexis Ortega",
-  publisher: "Alexis Ortega",
+  authors: [{ name: "Alexis Reyes" }],
+  creator: "Alexis Reyes",
+  publisher: "Alexis Reyes",
   category: "technology",
   alternates: {
     canonical: "/",
@@ -84,7 +90,6 @@ export default function RootLayout({
       <body
         className={`${instrumentSans.className} antialiased flex flex-col items-center`}
       >
-        <link rel="canonical" href={siteUrl} />
         <script
           type="application/ld+json"
           suppressHydrationWarning
@@ -92,10 +97,23 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Person',
-              name: 'Alexis Ortega',
+              name: 'Alexis Reyes',
               description: siteDescription,
               url: siteUrl,
               jobTitle: 'Full Stack Developer',
+            }),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          suppressHydrationWarning
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'WebSite',
+              name: siteName,
+              url: siteUrl,
+              inLanguage: 'en',
             }),
           }}
         />
