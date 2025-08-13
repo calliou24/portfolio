@@ -168,7 +168,7 @@ export default function ContactFormSection() {
               <a
                 href="https://github.com/calliou24"
                 target="_blank"
-                rel="noreferrer nofollow noopener"
+                rel="noopener noreferrer"
               >
                 <Image
                   width={40}
@@ -183,7 +183,7 @@ export default function ContactFormSection() {
               <a
                 href="https://www.linkedin.com/in/angel-alexis-ortega-reyes-2156b6225/"
                 target="_blank"
-                rel="noreferrer nofollow noopener"
+                rel="noopener noreferrer"
               >
                 <Image
                   width={40}

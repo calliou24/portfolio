@@ -45,6 +45,7 @@ export const metadata: Metadata = {
     description: siteDescription,
     siteName,
     locale: "en_US",
+    alternateLocale: ["es_MX", "es_ES"],
     images: [
       {
         url: "/opengraph-image",
@@ -70,6 +71,13 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-video-preview': -1,
     },
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+  },
+  icons: {
+    icon: "/icon",
+    apple: "/apple-icon",
   },
 };
 
@@ -101,6 +109,22 @@ export default function RootLayout({
               description: siteDescription,
               url: siteUrl,
               jobTitle: 'Full Stack Developer',
+              '@id': `${siteUrl}#person`,
+              image: `${siteUrl}/opengraph-image`,
+              email: 'mailto:oretagalexis@gmail.com',
+              telephone: '+525616371209',
+              sameAs: [
+                'https://github.com/calliou24',
+                'https://www.linkedin.com/in/angel-alexis-ortega-reyes-2156b6225/',
+              ],
+              knowsAbout: [
+                'React',
+                'Next.js',
+                'TypeScript',
+                'Node.js',
+                'Web Performance',
+                'UX/UI',
+              ],
             }),
           }}
         />
@@ -114,6 +138,11 @@ export default function RootLayout({
               name: siteName,
               url: siteUrl,
               inLanguage: 'en',
+              potentialAction: {
+                '@type': 'ContactAction',
+                target: `${siteUrl}#contact`,
+                name: 'Contact Alexis',
+              },
             }),
           }}
         />

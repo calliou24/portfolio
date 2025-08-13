@@ -61,6 +61,7 @@ export default function ProfileDetails() {
             {dictionary[language].title}
           </motion.div>
         </h1>
+        <p className="sr-only">Full Stack Developer portfolio of Alexis Reyes: services, projects, experience, and contact.</p>
       </header>
       <div className="flex items-center justify-center gap-2">
         <motion.div

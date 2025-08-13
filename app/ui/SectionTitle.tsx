@@ -15,11 +15,11 @@ export default function SectionTitle({
     <header>
       <div className="flex flex-col gap-2 w-full items-center md:items-start">
         {Icon}
-        <h3 className={`${titleStyle} ${titleBG} text-center md:text-left`}>
+        <h2 className={`${titleStyle} ${titleBG} text-center md:text-left`}>
           <span className="text-black">{title}</span>
           <br />
           {subtitle}
-        </h3>
+        </h2>
       </div>
       <p className="text-neutral-700 mt-5 text-center md:text-left">
         {description}
